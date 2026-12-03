@@ -1,1 +1,1 @@
-AI Training Week 1
+Generative AI Training Week 1
