@@ -1,1 +1,1 @@
-Generative AI Training Week 1
+Python and Generative AI Training Week 1
